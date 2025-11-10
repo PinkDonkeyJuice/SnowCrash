@@ -1,0 +1,5 @@
+1. cat /etc/passwd => flag01 has a password placeholder hashed and not hidden
+2. copied hashed password into a text file
+3. Downloaded john the ripper tool for brute-forcing hashed passwords
+4. Found acbdefg as flag01 password
+5. Flag is: f2av5il02puano7naaf6adaaf

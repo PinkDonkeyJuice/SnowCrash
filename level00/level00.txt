@@ -1,0 +1,15 @@
+1. Tried navigating in system files
+2. Opened "open" and got hacked
+3. Looked for user files with:
+    find / -user level00 2>/dev/null
+3. Looked for all users with:
+    'getent passwd | cut -d: -f1'
+    there is a user flag00 -> flag14
+4. Searched for files owned by flag00 and without errors:
+    find / -user level00 2>/dev/null
+        Results: /usr/sbin/john, /rofs/usr/sbin/john
+5. Opened files: cdiiddwpgswtgt 
+6. Use cesar decoder to find: nottoohardhere
+7. su flag00
+    password: nottoohardhere
+8. getflag => x24ti5gi3x0ol2eh4esiuxias

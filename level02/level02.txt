@@ -1,0 +1,15 @@
+1. level02.pcap file
+
+2. Scp to copy file to analysis VM for secure analysis
+
+3. Strings level02.pcap => "Password: Nf&Nat"
+
+4. tshark -r file.pcap -Y "frame contains \"Password\"" => Found packet 23
+
+5. Opened in Wireshark => Inspected TCP stream => Found Password: ft_wandr...NDRel.L0L
+
+6. Doesn´t work as password. Inspected each character, the '.' in their packets are registered as 7f data => 127 in decimal => in ASCII table: DEL
+
+7. Final password becomes ft_waNDReL0L
+
+8. Flag is kooda2puivaav1idi4f57q8iq
